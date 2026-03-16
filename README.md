@@ -30,7 +30,7 @@ Documents (PDF/MD/TXT)
     ▼
 ┌─────────────────────────────────────────────┐
 │  GENERATION                                 │
-│  Mistral-7B (HF Inference API)             │
+│  Meta-Llama-3-8B (HF Inference API)        │
 │  Citation-Enforced Prompt → [Source N]      │
 └─────────────────────────────────────────────┘
     │
@@ -60,7 +60,7 @@ Documents (PDF/MD/TXT)
 | Vector DB | Qdrant |
 | Sparse Index | `rank-bm25` (BM25Okapi) |
 | Reranker | `cross-encoder/ms-marco-MiniLM-L-6-v2` |
-| LLM | Mistral-7B-Instruct (HF Inference API) |
+| LLM | Meta-Llama-3-8B-Instruct (HF Inference API) |
 | Faithfulness | `cross-encoder/nli-deberta-v3-small` |
 | API | FastAPI + Pydantic v2 |
 | Experiment Tracking | MLflow |

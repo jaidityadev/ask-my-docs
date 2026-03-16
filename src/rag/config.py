@@ -20,7 +20,7 @@ class Settings(BaseSettings):
     # Models
     embedding_model: str = "sentence-transformers/all-MiniLM-L6-v2"
     reranker_model: str = "cross-encoder/ms-marco-MiniLM-L-6-v2"
-    llm_model: str = "mistralai/Mistral-7B-Instruct-v0.3"
+    llm_model: str = "meta-llama/Meta-Llama-3-8B-Instruct"
     nli_model: str = "cross-encoder/nli-deberta-v3-small"
 
     # HuggingFace

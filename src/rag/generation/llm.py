@@ -23,20 +23,20 @@ class HFInferenceClient:
 
     def __init__(self, model: str, token: str | None = None):
         self.model = model
-        self.client = InferenceClient(model=model, token=token)
+        self.client = InferenceClient(token=token)
         logger.info(f"Initialized HF Inference client: {model}")
 
     def generate(self, prompt: str, max_tokens: int = 512) -> str:
-        """Generate text using HuggingFace Inference API."""
-        response = self.client.text_generation(
-            prompt,
-            max_new_tokens=max_tokens,
+        """Generate text using HuggingFace Inference API (chat completion)."""
+        response = self.client.chat_completion(
+            model=self.model,
+            messages=[
+                {"role": "user", "content": prompt},
+            ],
+            max_tokens=max_tokens,
             temperature=0.1,
-            repetition_penalty=1.1,
-            do_sample=True,
-            return_full_text=False,
         )
-        return response.strip()
+        return response.choices[0].message.content.strip()
 
 
 class MockLLMClient:
