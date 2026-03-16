@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip3 list:*)",
+      "Bash(python -m venv .venv)",
+      "Bash(source .venv/bin/activate)",
+      "Bash(pip install:*)",
+      "Bash(pytest tests/ -v --tb=short)",
+      "Bash(python3 -c \":*)",
+      "Bash(ruff check:*)"
+    ]
+  }
+}
